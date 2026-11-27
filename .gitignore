@@ -1,3 +1,4 @@
 assets-src/
 __pycache__/
 *.log
+setup-alarm-log.txt
