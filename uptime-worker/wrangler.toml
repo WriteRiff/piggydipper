@@ -1,4 +1,4 @@
-name = "piggydipper-uptime"
+﻿name = "piggydipper-uptime"
 main = "src/index.js"
 compatibility_date = "2026-11-01"
 workers_dev = true
@@ -8,4 +8,5 @@ crons = ["* * * * *"]
 
 [[kv_namespaces]]
 binding = "STATE"
-id = "REPLACE_WITH_KV_ID"
+id = "27491b0a8c2849b9a13a7c522779faa0"
+

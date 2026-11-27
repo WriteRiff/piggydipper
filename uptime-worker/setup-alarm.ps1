@@ -10,7 +10,7 @@ try {
   "1/4 Signing in to Cloudflare (click Allow in the browser tab that opens)..." | Tee-Object $log -Append
   npx --yes wrangler login
   "2/4 Creating the memory store..." | Tee-Object $log -Append
-  $out = npx wrangler kv namespace create STATE 2>&1 | Out-String
+  $out = npx wrangler kv namespace create piggydipper-state 2>&1 | Out-String
   $m = [regex]::Match($out, '([0-9a-f]{32})')
   if (-not $m.Success) { throw "Could not read the new store id. Output: $out" }
   (Get-Content wrangler.toml -Raw) -replace 'REPLACE_WITH_KV_ID', $m.Value | Set-Content wrangler.toml -Encoding utf8
