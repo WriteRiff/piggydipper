@@ -15,13 +15,13 @@ SITE = HERE.parent
 DATA = json.loads((SITE / "content" / "data.json").read_text(encoding="utf-8"))
 ING = json.loads((SITE / "content" / "ingredients-raw.json").read_text(encoding="utf-8"))
 
-LIVE = False                      # flip to True on launch day
+LIVE = True                       # flip to True on launch day
 DOMAIN = "piggydipper.com"
 SITE_URL = f"https://{DOMAIN}/"
 PHONE_TEL = "5012760212"
 PHONE = "(501) 276-0212"
 FORM_ENDPOINT = "https://formspree.io/f/xwlozybj"                # Formspree form address, e.g. https://formspree.io/f/abcdwxyz (public by design). Set before launch.
-CF_TOKEN = ""                     # Cloudflare Web Analytics token (public by design). Set on launch.
+CF_TOKEN = "2b063ad5b46046fcbb90673992199415"                     # Cloudflare Web Analytics token (public by design). Set on launch.
 FACEBOOK = "https://www.facebook.com/1078774705329269"
 TIKTOK = "https://www.tiktok.com/@piggydippercakepops"
 
