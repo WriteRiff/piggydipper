@@ -1,0 +1,288 @@
+{
+ "PHOTOS": [
+  [
+   "cookie-mm",
+   "Made from scratch cookies with candy pieces",
+   "bake"
+  ],
+  [
+   "cookie-chip",
+   "Thick chocolate chip cookies",
+   "bake"
+  ],
+  [
+   "cinnamon-top",
+   "A homemade cinnamon roll with cream cheese flavored icing",
+   "bake"
+  ],
+  [
+   "cookie-split",
+   "Chocolate chip cookies broken open",
+   "bake"
+  ],
+  [
+   "cookie-bite",
+   "Candy cookies, one with a bite out",
+   "bake"
+  ],
+  [
+   "cookie-dough",
+   "Cookie dough scooped into thick mounds",
+   "bake"
+  ],
+  [
+   "cinnamon-pans",
+   "Pans of iced cinnamon rolls",
+   "bake"
+  ],
+  [
+   "cinnamon-icing",
+   "A cinnamon roll under thick icing",
+   "bake"
+  ],
+  [
+   "music-tray",
+   "Rows of music note cake pops",
+   "pops"
+  ],
+  [
+   "music-close",
+   "Music note cake pops up close",
+   "pops"
+  ],
+  [
+   "music-angle",
+   "Music note cake pops on kraft paper",
+   "pops"
+  ],
+  [
+   "music-grid",
+   "A full tray of music note cake pops",
+   "pops"
+  ],
+  [
+   "music-row",
+   "Music note pops lined up to set",
+   "pops"
+  ],
+  [
+   "music-mix",
+   "Chocolate, vanilla and red striped music pops",
+   "pops"
+  ],
+  [
+   "gift-box",
+   "Two boxes of decorated cake pops",
+   "pops"
+  ],
+  [
+   "daisy-pop",
+   "A hand-decorated daisy cake pop",
+   "pops"
+  ],
+  [
+   "wrapped-pops",
+   "Wrapped pops beside a Piggy Dipper apron",
+   "pops"
+  ],
+  [
+   "white-pops",
+   "White-dipped pops setting",
+   "pops"
+  ],
+  [
+   "cereal-pops",
+   "White-dipped pops topped with cereal",
+   "pops"
+  ],
+  [
+   "cookies-cream",
+   "Cookie-crumble pops on a green plate",
+   "pops"
+  ],
+  [
+   "biscoff",
+   "White-dipped pops beside cookie butter",
+   "pops"
+  ],
+  [
+   "swiss-roll",
+   "Chocolate-dipped pops with white swirls",
+   "pops"
+  ],
+  [
+   "choc-sprinkle",
+   "Chocolate-dipped pops with white sprinkles",
+   "pops"
+  ],
+  [
+   "crispy-tray",
+   "A tray of dipped treats setting",
+   "pops"
+  ],
+  [
+   "dog-treats",
+   "White-dipped pops with bone-shaped cookie toppers",
+   "pops"
+  ],
+  [
+   "cookies",
+   "Cookies on green plates",
+   "bake"
+  ],
+  [
+   "cinnamon-roll",
+   "A homemade cinnamon roll, cut open",
+   "bake"
+  ],
+  [
+   "dipping",
+   "Hand-dipping a pop",
+   "kitchen"
+  ],
+  [
+   "kitchen-mixer",
+   "Mixing in the Piggy Dipper kitchen",
+   "kitchen"
+  ],
+  [
+   "kitchen-table",
+   "Fresh pops laid out on the kitchen counter",
+   "kitchen"
+  ]
+ ],
+ "FLAVORS": [
+  {
+   "n": "Fruity Pebbles",
+   "d": "A colorful blend of vanilla, strawberry, and orange cake flavors, dipped in creamy white coating mixed with crunchy Fruity Pebbles cereal.",
+   "coat": "#fff7ee",
+   "dz": "#f39aa0",
+   "top": "flakes"
+  },
+  {
+   "n": "Nerds",
+   "d": "Sweet and tangy cake pop coated in creamy vanilla confectionery coating and finished with crunchy Nerds candy.",
+   "coat": "#fffaf2",
+   "dz": "#c99be6",
+   "top": "dots"
+  },
+  {
+   "n": "Cookies and Cream",
+   "d": "A rich cookies and cream cake pop dipped in creamy coating and packed with chocolate cookie flavor.",
+   "coat": "#f8f1e7",
+   "dz": "#2a1d24",
+   "top": "crumbs"
+  },
+  {
+   "n": "Confetti",
+   "d": "A celebration in every bite! Our Confetti cake pop features soft vanilla cake filled with colorful sprinkles and coated in creamy white confectionery coating.",
+   "coat": "#fffaf4",
+   "dz": "#ffffff",
+   "top": "sprinkles"
+  },
+  {
+   "n": "Strawberry",
+   "d": "Moist strawberry cake dipped in rich vanilla coating, creating the perfect balance of creamy sweetness and fresh strawberry flavor.",
+   "coat": "#fff6f1",
+   "dz": "#e9707a",
+   "top": "none"
+  },
+  {
+   "n": "French Vanilla",
+   "d": "A timeless classic featuring rich vanilla cake coated in creamy vanilla confectionery coating for a smooth, sweet flavor that's simple, elegant, and always satisfying.",
+   "coat": "#fff4ea",
+   "dz": "#ffffff",
+   "top": "none"
+  },
+  {
+   "n": "Double Chocolate",
+   "d": "For the serious chocolate lover! Rich chocolate cake coated in creamy chocolate confectionery coating delivers a decadent chocolate experience from the first bite to the last.",
+   "coat": "#4a2a33",
+   "dz": "#2a1d24",
+   "top": "none"
+  },
+  {
+   "n": "Lemon Blueberry",
+   "d": "Bright lemon cake paired with sweet blueberry flavor, dipped in creamy white confectionery coating for a refreshing combination of citrus and berry in every bite.",
+   "coat": "#fffbef",
+   "dz": "#f7e27a",
+   "top": "berries"
+  }
+ ],
+ "TREATS": [
+  [
+   "Dipped Pretzel Rods",
+   "Sweet, salty, and chocolate-dipped to perfection. Our pretzel rods deliver the perfect crunch and are ideal for sharing—or keeping all to yourself."
+  ],
+  [
+   "Specialty Dipped Pretzel Rods",
+   "Take your pretzel rod to the next level! Our specialty rods feature delicious extras such as marshmallow crème, graham crackers, caramel, cookies, candy, sprinkles, and other creative Piggy Dipper combinations. Keep an eye out for a variety of rotating flavors."
+  ],
+  [
+   "Dipped Marshmallow",
+   "Soft, fluffy marshmallows hand-dipped in rich chocolate and offered in a variety of delicious flavors—from classic chocolate-dipped to Cookies & Cream, S'mores, and other sweet creations."
+  ],
+  [
+   "Dipped Rice Krispie Treat",
+   "A childhood favorite with a chocolatey twist. Our dipped Rice Krispie treats combine crispy, chewy goodness with rich chocolate and a variety of rotating toppings and flavors."
+  ],
+  [
+   "Dipped Oreo",
+   "Because sometimes an Oreo deserves a little extra attention. Each cookie is hand-dipped and transformed into a chocolate-covered treat that's almost too good to share."
+  ],
+  [
+   "Dipped Nutter Butter",
+   "One of Piggy Dipper's favorite treats! Crispy peanut butter sandwich cookies dipped in creamy chocolate or vanilla coating and topped with fun drizzles, candies, sprinkles, or seasonal decorations."
+  ]
+ ],
+ "TERMS": [
+  [
+   "1. About Us",
+   "<p>Piggy Dipper Cake Pops is a home-based cottage food business serving customers in Central Arkansas. We specialize in handcrafted cake pops and dipped treats made in small batches.</p>"
+  ],
+  [
+   "2. Products",
+   "<p>All products are handcrafted and may vary in appearance, decoration, color, size, shape, and packaging. Product photos are intended to represent the general appearance of the item and may not exactly match the final product received.</p><p>Piggy Dipper Cake Pops reserves the right to modify product designs, decorations, colors, flavors, ingredients, recipes, packaging, and product offerings at any time without prior notice. Seasonal and limited-time products are offered while supplies last and may be changed, substituted, or discontinued at our discretion.</p><p>While we strive to maintain consistency and quality, handcrafted products and ingredient availability may result in variations between batches.</p>"
+  ],
+  [
+   "3. Ordering and Payment",
+   "<p>Payment is required at the time of purchase unless other arrangements have been made in advance. We accept approved payment methods available through our point-of-sale and online ordering systems.</p><p>All listed prices are subject to applicable sales tax. Sales tax will be calculated and added at the time of purchase.</p><p>Prices, product availability, and promotions are subject to change without notice.</p>"
+  ],
+  [
+   "4. Custom Orders",
+   "<p>Custom orders may be accepted on a limited basis and are subject to availability. Piggy Dipper Cake Pops reserves the right to decline any custom order request at our sole discretion.</p><p>While we strive to accommodate customer preferences whenever possible, we cannot guarantee the availability of specific designs, colors, flavors, themes, or completion dates. Once a custom order has been accepted, modifications, cancellations, refunds, or exchanges will not be offered.</p><p>By placing a custom order, customers acknowledge that handcrafted products may vary slightly in appearance and agree to the terms of the order as confirmed by Piggy Dipper Cake Pops.</p>"
+  ],
+  [
+   "5. Pickup and Delivery",
+   "<p>Customers are responsible for arriving at the agreed-upon pickup time and location. If local delivery is offered, delivery availability, fees, and service areas will be communicated at the time of ordering.</p><p>Piggy Dipper Cake Pops is not responsible for damage to products after pickup or delivery has been completed.</p>"
+  ],
+  [
+   "6. Allergens",
+   "<p>Our products are prepared in a home kitchen environment and may contain or come into contact with common allergens, including but not limited to:</p><ul><li>Milk</li><li>Eggs</li><li>Wheat</li><li>Soy</li><li>Peanuts</li><li>Tree nuts</li></ul><p>Customers with food allergies or dietary restrictions should exercise caution before purchasing our products. <strong>Piggy Dipper Cake Pops cannot guarantee that any product is free from allergens or cross-contact with allergens.</strong></p>"
+  ],
+  [
+   "7. Cottage Food Notice",
+   "<p>Our products are produced in a home kitchen that is exempt from state licensing and inspection under applicable Arkansas cottage food laws.</p>"
+  ],
+  [
+   "8. Intellectual Property",
+   "<p>All content on this website, including logos, photographs, graphics, text, and branding, is the property of Piggy Dipper Cake Pops and may not be copied, reproduced, or used without written permission.</p>"
+  ],
+  [
+   "9. Website Use",
+   "<p>You agree not to use this website for any unlawful purpose or in any way that could damage, disable, or interfere with the operation of this website.</p>"
+  ],
+  [
+   "10. Limitation of Liability",
+   "<p>To the fullest extent permitted by law, Piggy Dipper Cake Pops shall not be liable for any indirect, incidental, special, or consequential damages arising from the purchase or consumption of our products or use of this website.</p>"
+  ],
+  [
+   "11. Changes to These Terms",
+   "<p>We reserve the right to modify these Terms and Conditions at any time. Updated terms will be posted on this page with a revised effective date.</p>"
+  ],
+  [
+   "12. Contact Information",
+   "<p>If you have questions regarding these Terms and Conditions, please contact:</p><p>Piggy Dipper Cake Pops<br>Serving Central Arkansas<br>Email: Janavbeckman@yahoo.com</p>"
+  ]
+ ]
+}

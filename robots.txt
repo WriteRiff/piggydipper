@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://piggydipper.com/sitemap.xml

@@ -1,0 +1,38 @@
+/* Additions on top of design.css (the chosen "Classic, Current" design): real forms, accessibility, reduced motion. */
+[hidden]:not([hidden=until-found i]){display:none!important}
+.skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--fg);color:var(--bg);padding:.7em 1.1em;border-radius:0 0 12px 0;font-weight:600}
+.skip:focus{left:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.form-status{flex-basis:100%;font-weight:600;min-height:1.4em}
+.form-status.ok{color:var(--accent)}
+.form-status.err{color:#b3261e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .form-status.err{color:#ffb4ab}}
+form.stand-in{display:grid;gap:1rem}
+.pigpen form{align-items:center}
+.pigpen input[type=email]{color:var(--fg)}
+.btn[disabled]{opacity:.6;cursor:wait}
+a.btn{text-decoration:none}
+.foot-meta a{color:inherit}
+footer.site a:not(.btn){color:inherit}
+footer.site p a{text-decoration:underline}
+.masonry{display:block;columns:3 260px;column-gap:14px}
+.masonry button{display:block;width:100%;margin:0 0 14px;break-inside:avoid}
+.masonry button[hidden]{display:none!important}
+.field input:focus-visible,.field textarea:focus-visible{border-color:var(--accent)}
+.page-hero .big-phone{color:var(--accent)}
+.notice a.btn,.price-card.hot a.btn{display:inline-flex}
+/* no JavaScript: show the menu */
+.no-js nav.main{display:flex!important;position:static;flex-direction:row;flex-wrap:wrap}
+.no-js .menu-btn{display:none!important}
+.strip{overflow-x:auto;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+/* Reduce motion: stop every looping or entrance animation and transition; keep the content. */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1!important;transform:none!important}
+  .strip{mask-image:none}
+  .strip-track{width:auto}
+  .strip-track img[aria-hidden="true"]{display:none}
+}
+.checks label{white-space:nowrap}
